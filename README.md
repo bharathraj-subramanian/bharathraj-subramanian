@@ -1,4 +1,7 @@
-# Bharathraj Subramanian
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/hero?username=bharathraj-subramanian&amp;theme=dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182353261%3Fv%3D4">
+  <img alt="Bharathraj S, @bharathraj-subramanian" src="https://www.gitskins.com/api/section/hero?username=bharathraj-subramanian&amp;theme=zen&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182353261%3Fv%3D4" width="100%">
+</picture>
 
 Computer science undergraduate in Tamil Nadu. I build computer vision models, RFID hardware and the software around them.
 
