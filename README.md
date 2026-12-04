@@ -17,7 +17,7 @@ Computer science undergraduate in Tamil Nadu. I build computer vision models, RF
 
 | Project | What it is |
 |---|---|
-| [Campus bus tracking](https://bharathraj-subramanian.pages.dev/work/bus-tracking/) | RFID gate service on a Raspberry Pi, an Expo driver app, React portals and a Supabase backend. Private repository, write-up on my portfolio |
+| [Campus bus tracking](https://github.com/bharathraj-subramanian/college-bus-system-clean) | RFID gate service on a Raspberry Pi, an Expo driver app, React portals and a Supabase backend. Private repository, write-up on my portfolio |
 | [Aegis-X](https://github.com/bharathraj-subramanian/project0/tree/HEAD/aegis-x) | React, TypeScript and Tailwind community dashboard built for the SRM Madurai Deployathon |
 | [EcoTrace](https://github.com/bharathraj-subramanian/eco-trace) ([demo](https://bharathraj-subramanian.github.io/eco-trace/)) | Web app that turns everyday consumption into an ecological footprint, with charts and CSV, JSON and PDF export |
 | [Python_Projects](https://github.com/bharathraj-subramanian/Python_Projects) | PyQt6 apps, data structures and a URL shortener |
