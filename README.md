@@ -4,11 +4,11 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bharathraj-subramanian"><img src="https://www.gitskins.com/api/section/hero?username=bharathraj-subramanian&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182353261%3Fv%3D4" alt="bharathraj-subramanian hero visual" /></a>
 </p>
 
-**Bharathraj S** · Frontend or full-stack engineer
+**Bharathraj S** · Python or full-stack engineer
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Python or full-stack engineer
 LOCATION    = Nagapattinam
 PUBLIC_REPOS = 10
 COMMUNITY   = 0 followers</code></pre>
